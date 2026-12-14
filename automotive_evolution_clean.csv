@@ -1,0 +1,601 @@
+car_id,decade_era,powertrain,body_type,horsepower_hp,emission_co2_g_km,avg_range_km,annual_sales_units
+CAR-2001,1. 1990s (ICE Era),Gasoline,Hatchback,107.3,174.0,486.8,43801
+CAR-2002,1. 1990s (ICE Era),Gasoline,SUV,127.5,212.5,444.1,31453
+CAR-2003,1. 1990s (ICE Era),Gasoline,SUV,128.9,201.4,470.2,64505
+CAR-2004,1. 1990s (ICE Era),Gasoline,SUV,102.0,194.8,413.2,42053
+CAR-2005,1. 1990s (ICE Era),Gasoline,Sedan,124.4,198.3,440.0,48344
+CAR-2006,1. 1990s (ICE Era),Gasoline,Pickup,116.4,215.6,401.4,63478
+CAR-2007,1. 1990s (ICE Era),Gasoline,SUV,102.6,194.2,509.3,60460
+CAR-2008,1. 1990s (ICE Era),Gasoline,Sedan,111.6,214.6,457.5,47932
+CAR-2009,1. 1990s (ICE Era),Gasoline,Pickup,110.1,216.1,441.2,44175
+CAR-2010,1. 1990s (ICE Era),Gasoline,Sedan,116.4,230.1,445.7,55774
+CAR-2011,1. 1990s (ICE Era),Gasoline,Pickup,106.8,215.6,453.2,51216
+CAR-2012,1. 1990s (ICE Era),Gasoline,SUV,122.6,222.4,468.2,47105
+CAR-2013,1. 1990s (ICE Era),Gasoline,Pickup,105.3,200.0,467.5,76097
+CAR-2014,1. 1990s (ICE Era),Gasoline,Pickup,105.0,172.2,429.7,46213
+CAR-2015,1. 1990s (ICE Era),Gasoline,Sedan,93.9,208.8,454.2,52172
+CAR-2016,1. 1990s (ICE Era),Gasoline,SUV,109.6,215.4,441.2,48071
+CAR-2017,1. 1990s (ICE Era),Gasoline,Pickup,101.0,208.7,455.7,61407
+CAR-2018,1. 1990s (ICE Era),Gasoline,Hatchback,92.6,189.1,426.4,44442
+CAR-2019,1. 1990s (ICE Era),Gasoline,Sedan,123.3,204.0,417.4,57467
+CAR-2020,1. 1990s (ICE Era),Gasoline,Sedan,111.2,201.4,481.2,28115
+CAR-2021,1. 1990s (ICE Era),Gasoline,Sedan,126.1,193.2,454.4,39737
+CAR-2022,1. 1990s (ICE Era),Gasoline,SUV,95.2,229.7,392.5,44833
+CAR-2023,1. 1990s (ICE Era),Gasoline,Sedan,94.9,239.9,449.5,51710
+CAR-2024,1. 1990s (ICE Era),Gasoline,Sedan,100.5,226.0,488.4,42099
+CAR-2025,1. 1990s (ICE Era),Gasoline,Hatchback,94.9,215.4,467.2,50568
+CAR-2026,1. 1990s (ICE Era),Gasoline,SUV,121.3,223.0,503.7,60791
+CAR-2027,1. 1990s (ICE Era),Gasoline,Sedan,88.2,179.0,428.1,52890
+CAR-2028,1. 1990s (ICE Era),Gasoline,Sedan,136.3,218.1,402.5,54605
+CAR-2029,1. 1990s (ICE Era),Gasoline,Pickup,108.2,229.5,462.4,36422
+CAR-2030,1. 1990s (ICE Era),Gasoline,SUV,108.1,229.7,456.9,55347
+CAR-2031,1. 1990s (ICE Era),Gasoline,Hatchback,107.7,187.8,411.3,33926
+CAR-2032,1. 1990s (ICE Era),Gasoline,Sedan,115.3,226.8,444.0,52234
+CAR-2033,1. 1990s (ICE Era),Gasoline,Pickup,110.8,188.6,415.6,62695
+CAR-2034,1. 1990s (ICE Era),Gasoline,Hatchback,112.8,204.4,451.7,56055
+CAR-2035,1. 1990s (ICE Era),Gasoline,Hatchback,139.4,192.5,393.3,37562
+CAR-2036,1. 1990s (ICE Era),Gasoline,SUV,107.7,209.5,422.7,43247
+CAR-2037,1. 1990s (ICE Era),Gasoline,SUV,97.6,226.8,432.2,38019
+CAR-2038,1. 1990s (ICE Era),Gasoline,SUV,108.5,220.0,373.2,34724
+CAR-2039,1. 1990s (ICE Era),Gasoline,Sedan,126.2,222.1,401.6,51677
+CAR-2040,1. 1990s (ICE Era),Gasoline,Sedan,122.7,213.1,379.0,35413
+CAR-2041,1. 1990s (ICE Era),Gasoline,Hatchback,103.9,243.4,420.5,21639
+CAR-2042,1. 1990s (ICE Era),Gasoline,Hatchback,118.4,209.2,453.9,48052
+CAR-2043,1. 1990s (ICE Era),Gasoline,Pickup,121.3,204.8,412.8,49380
+CAR-2044,1. 1990s (ICE Era),Gasoline,SUV,129.3,215.4,418.6,59504
+CAR-2045,1. 1990s (ICE Era),Gasoline,SUV,111.1,202.1,453.3,47398
+CAR-2046,1. 1990s (ICE Era),Gasoline,Hatchback,107.9,191.1,497.7,43831
+CAR-2047,1. 1990s (ICE Era),Gasoline,Hatchback,115.3,212.1,438.5,56721
+CAR-2048,1. 1990s (ICE Era),Gasoline,Sedan,102.2,213.4,416.3,50241
+CAR-2049,1. 1990s (ICE Era),Gasoline,Sedan,105.4,212.8,436.8,47042
+CAR-2050,1. 1990s (ICE Era),Gasoline,Hatchback,119.7,193.9,432.5,71062
+CAR-2051,1. 1990s (ICE Era),Gasoline,SUV,97.8,232.5,439.7,49740
+CAR-2052,1. 1990s (ICE Era),Gasoline,Sedan,102.8,200.6,461.3,62468
+CAR-2053,1. 1990s (ICE Era),Gasoline,Pickup,105.8,197.1,360.5,36737
+CAR-2054,1. 1990s (ICE Era),Gasoline,Sedan,106.1,219.9,481.2,50314
+CAR-2055,1. 1990s (ICE Era),Gasoline,Sedan,108.8,191.0,427.1,41060
+CAR-2056,1. 1990s (ICE Era),Gasoline,SUV,105.1,202.8,387.0,53269
+CAR-2057,1. 1990s (ICE Era),Gasoline,Hatchback,104.6,226.5,383.6,38971
+CAR-2058,1. 1990s (ICE Era),Gasoline,Pickup,120.2,232.6,428.3,37043
+CAR-2059,1. 1990s (ICE Era),Gasoline,Hatchback,97.0,193.2,425.4,57322
+CAR-2060,1. 1990s (ICE Era),Gasoline,SUV,128.5,198.9,400.8,35548
+CAR-2061,1. 1990s (ICE Era),Gasoline,Pickup,117.6,179.5,437.1,38648
+CAR-2062,1. 1990s (ICE Era),Gasoline,Pickup,79.5,239.9,457.1,65607
+CAR-2063,1. 1990s (ICE Era),Gasoline,Pickup,100.4,215.1,420.3,50179
+CAR-2064,1. 1990s (ICE Era),Gasoline,Pickup,115.2,170.7,432.5,60102
+CAR-2065,1. 1990s (ICE Era),Gasoline,Hatchback,123.2,210.7,444.8,47267
+CAR-2066,1. 1990s (ICE Era),Gasoline,Sedan,99.5,224.5,439.1,46022
+CAR-2067,1. 1990s (ICE Era),Gasoline,Sedan,120.2,207.2,479.4,64857
+CAR-2068,1. 1990s (ICE Era),Gasoline,Pickup,125.0,201.7,420.3,54650
+CAR-2069,1. 1990s (ICE Era),Gasoline,Sedan,87.8,222.6,435.7,32984
+CAR-2070,1. 1990s (ICE Era),Gasoline,SUV,127.9,218.0,478.2,62952
+CAR-2071,1. 1990s (ICE Era),Gasoline,SUV,94.2,201.0,444.5,33012
+CAR-2072,1. 1990s (ICE Era),Gasoline,Pickup,98.0,198.3,455.5,49634
+CAR-2073,1. 1990s (ICE Era),Gasoline,Sedan,118.9,225.1,479.0,53465
+CAR-2074,1. 1990s (ICE Era),Gasoline,Sedan,114.3,212.6,482.2,40150
+CAR-2075,1. 1990s (ICE Era),Gasoline,SUV,123.6,221.4,435.6,44332
+CAR-2076,1. 1990s (ICE Era),Gasoline,Sedan,105.5,240.5,415.8,50830
+CAR-2077,1. 1990s (ICE Era),Gasoline,SUV,118.7,203.3,453.7,54816
+CAR-2078,1. 1990s (ICE Era),Gasoline,SUV,104.9,179.4,435.6,48777
+CAR-2079,1. 1990s (ICE Era),Gasoline,SUV,112.7,217.4,387.1,52163
+CAR-2080,1. 1990s (ICE Era),Gasoline,Hatchback,132.9,223.1,440.8,35153
+CAR-2081,1. 1990s (ICE Era),Gasoline,SUV,92.8,194.2,415.9,62081
+CAR-2082,1. 1990s (ICE Era),Gasoline,SUV,102.6,185.5,396.1,36909
+CAR-2083,1. 1990s (ICE Era),Gasoline,SUV,111.4,204.1,490.5,57702
+CAR-2084,1. 1990s (ICE Era),Gasoline,SUV,120.5,187.7,436.6,70801
+CAR-2085,1. 1990s (ICE Era),Gasoline,Sedan,107.0,219.8,499.0,43643
+CAR-2086,1. 1990s (ICE Era),Gasoline,SUV,100.2,181.1,407.8,55934
+CAR-2087,2. 2000s (Modern ICE),Diesel,Hatchback,171.3,162.4,538.2,54278
+CAR-2088,2. 2000s (Modern ICE),Diesel,Pickup,131.0,165.8,505.1,47590
+CAR-2089,2. 2000s (Modern ICE),Diesel,SUV,140.2,151.2,559.0,52947
+CAR-2090,2. 2000s (Modern ICE),Diesel,SUV,160.8,179.0,493.2,48403
+CAR-2091,2. 2000s (Modern ICE),Diesel,Pickup,152.5,189.5,509.2,59753
+CAR-2092,2. 2000s (Modern ICE),Diesel,SUV,149.1,182.2,492.8,64121
+CAR-2093,2. 2000s (Modern ICE),Diesel,Sedan,153.4,155.5,530.9,54769
+CAR-2094,2. 2000s (Modern ICE),Diesel,SUV,160.1,172.4,522.7,40977
+CAR-2095,2. 2000s (Modern ICE),Diesel,Sedan,161.7,170.6,541.6,47559
+CAR-2096,2. 2000s (Modern ICE),Diesel,SUV,123.5,188.0,508.6,52690
+CAR-2097,2. 2000s (Modern ICE),Diesel,Sedan,156.8,165.2,600.9,56197
+CAR-2098,2. 2000s (Modern ICE),Diesel,Pickup,168.0,170.1,517.8,50934
+CAR-2099,2. 2000s (Modern ICE),Diesel,Hatchback,142.8,165.3,468.0,58427
+CAR-2100,2. 2000s (Modern ICE),Diesel,SUV,168.5,182.6,564.5,57181
+CAR-2101,2. 2000s (Modern ICE),Diesel,SUV,161.3,174.1,540.7,69905
+CAR-2102,2. 2000s (Modern ICE),Diesel,SUV,180.6,163.8,502.0,49801
+CAR-2103,2. 2000s (Modern ICE),Diesel,Pickup,156.4,162.3,481.9,56212
+CAR-2104,2. 2000s (Modern ICE),Diesel,SUV,160.9,175.0,505.5,58201
+CAR-2105,2. 2000s (Modern ICE),Diesel,Hatchback,134.7,171.6,507.4,64406
+CAR-2106,2. 2000s (Modern ICE),Diesel,Pickup,132.8,172.5,534.2,43188
+CAR-2107,2. 2000s (Modern ICE),Diesel,Sedan,143.1,181.4,503.7,56256
+CAR-2108,2. 2000s (Modern ICE),Diesel,Pickup,167.5,170.9,481.3,45775
+CAR-2109,2. 2000s (Modern ICE),Diesel,Sedan,128.4,184.1,496.2,46377
+CAR-2110,2. 2000s (Modern ICE),Diesel,Hatchback,174.6,187.6,554.5,43083
+CAR-2111,2. 2000s (Modern ICE),Diesel,Hatchback,153.9,164.7,561.5,52587
+CAR-2112,2. 2000s (Modern ICE),Diesel,SUV,184.7,163.8,618.3,73552
+CAR-2113,2. 2000s (Modern ICE),Diesel,Hatchback,143.3,155.6,506.7,54546
+CAR-2114,2. 2000s (Modern ICE),Diesel,SUV,148.1,161.3,599.0,55610
+CAR-2115,2. 2000s (Modern ICE),Diesel,SUV,140.2,153.2,434.8,47368
+CAR-2116,2. 2000s (Modern ICE),Diesel,Pickup,147.0,165.1,516.2,53110
+CAR-2117,2. 2000s (Modern ICE),Diesel,SUV,135.0,139.2,537.1,61528
+CAR-2118,2. 2000s (Modern ICE),Diesel,SUV,160.6,163.6,411.3,54204
+CAR-2119,2. 2000s (Modern ICE),Diesel,Hatchback,125.0,173.9,519.2,56029
+CAR-2120,2. 2000s (Modern ICE),Diesel,SUV,178.5,172.0,565.1,64847
+CAR-2121,2. 2000s (Modern ICE),Diesel,Sedan,143.0,159.5,535.8,57019
+CAR-2122,2. 2000s (Modern ICE),Diesel,Pickup,150.4,155.2,491.6,75823
+CAR-2123,2. 2000s (Modern ICE),Diesel,SUV,113.9,149.7,486.5,47760
+CAR-2124,2. 2000s (Modern ICE),Diesel,Pickup,152.5,182.1,559.1,53936
+CAR-2125,2. 2000s (Modern ICE),Diesel,Pickup,159.4,154.0,580.6,51298
+CAR-2126,2. 2000s (Modern ICE),Diesel,SUV,136.7,186.8,506.6,44474
+CAR-2127,2. 2000s (Modern ICE),Diesel,SUV,167.5,161.7,520.2,56735
+CAR-2128,2. 2000s (Modern ICE),Diesel,SUV,138.5,155.3,509.5,40110
+CAR-2129,2. 2000s (Modern ICE),Diesel,Pickup,163.8,178.2,481.0,45879
+CAR-2130,2. 2000s (Modern ICE),Diesel,Pickup,173.2,141.3,622.2,67003
+CAR-2131,2. 2000s (Modern ICE),Diesel,SUV,156.7,153.3,478.5,50910
+CAR-2132,2. 2000s (Modern ICE),Diesel,SUV,135.6,156.8,467.3,62573
+CAR-2133,2. 2000s (Modern ICE),Diesel,Pickup,177.8,151.3,539.5,59195
+CAR-2134,2. 2000s (Modern ICE),Diesel,SUV,190.9,166.6,466.7,56710
+CAR-2135,2. 2000s (Modern ICE),Diesel,SUV,165.5,165.1,592.4,57417
+CAR-2136,2. 2000s (Modern ICE),Diesel,Sedan,138.2,165.4,540.5,50121
+CAR-2137,2. 2000s (Modern ICE),Diesel,SUV,175.4,160.7,473.2,41658
+CAR-2138,2. 2000s (Modern ICE),Diesel,Sedan,171.5,173.6,507.5,57550
+CAR-2139,2. 2000s (Modern ICE),Diesel,SUV,164.4,197.9,534.8,24469
+CAR-2140,2. 2000s (Modern ICE),Diesel,Sedan,147.7,154.3,526.7,70083
+CAR-2141,2. 2000s (Modern ICE),Diesel,Sedan,125.7,139.9,586.6,65059
+CAR-2142,2. 2000s (Modern ICE),Diesel,SUV,153.8,169.3,458.2,48683
+CAR-2143,2. 2000s (Modern ICE),Diesel,Sedan,159.9,157.0,458.2,55598
+CAR-2144,2. 2000s (Modern ICE),Diesel,Pickup,130.7,168.3,572.1,60373
+CAR-2145,2. 2000s (Modern ICE),Diesel,SUV,161.1,203.8,519.5,51143
+CAR-2146,2. 2000s (Modern ICE),Diesel,Hatchback,137.9,164.0,523.9,50285
+CAR-2147,2. 2000s (Modern ICE),Diesel,Pickup,176.9,151.0,474.9,61658
+CAR-2148,2. 2000s (Modern ICE),Diesel,Hatchback,149.5,165.0,498.7,57423
+CAR-2149,2. 2000s (Modern ICE),Diesel,SUV,162.6,151.5,485.0,51628
+CAR-2150,2. 2000s (Modern ICE),Diesel,Pickup,177.5,175.5,522.5,66288
+CAR-2151,2. 2000s (Modern ICE),Diesel,Pickup,177.5,181.7,616.8,52727
+CAR-2152,2. 2000s (Modern ICE),Diesel,SUV,178.6,162.9,478.3,57215
+CAR-2153,2. 2000s (Modern ICE),Diesel,SUV,168.9,139.3,540.1,57112
+CAR-2154,2. 2000s (Modern ICE),Diesel,Sedan,171.9,178.6,559.9,49027
+CAR-2155,2. 2000s (Modern ICE),Diesel,Hatchback,128.3,175.9,515.6,55437
+CAR-2156,2. 2000s (Modern ICE),Diesel,Pickup,141.6,163.5,502.4,53289
+CAR-2157,2. 2000s (Modern ICE),Diesel,Pickup,154.5,124.2,552.3,50853
+CAR-2158,2. 2000s (Modern ICE),Diesel,SUV,137.8,153.9,548.4,34955
+CAR-2159,2. 2000s (Modern ICE),Diesel,Pickup,158.2,181.7,507.3,65949
+CAR-2160,2. 2000s (Modern ICE),Diesel,SUV,148.1,135.1,493.2,52161
+CAR-2161,2. 2000s (Modern ICE),Diesel,SUV,154.4,182.5,514.6,34037
+CAR-2162,2. 2000s (Modern ICE),Diesel,Sedan,176.6,168.3,591.3,61862
+CAR-2163,2. 2000s (Modern ICE),Diesel,SUV,171.2,185.7,532.6,44072
+CAR-2164,2. 2000s (Modern ICE),Diesel,Pickup,150.2,187.4,552.2,64967
+CAR-2165,2. 2000s (Modern ICE),Diesel,SUV,154.5,141.5,499.6,61042
+CAR-2166,2. 2000s (Modern ICE),Diesel,SUV,178.3,206.4,485.7,43414
+CAR-2167,2. 2000s (Modern ICE),Diesel,SUV,168.1,185.6,495.0,53552
+CAR-2168,2. 2000s (Modern ICE),Diesel,Sedan,162.8,166.3,454.7,55786
+CAR-2169,2. 2000s (Modern ICE),Diesel,Hatchback,186.4,184.1,480.9,55356
+CAR-2170,2. 2000s (Modern ICE),Diesel,Pickup,143.4,185.1,526.9,60969
+CAR-2171,2. 2000s (Modern ICE),Diesel,Hatchback,146.7,181.0,528.8,57497
+CAR-2172,2. 2000s (Modern ICE),Diesel,Pickup,134.6,184.0,557.7,32931
+CAR-2173,2. 2000s (Modern ICE),Diesel,Sedan,169.9,144.2,567.7,48785
+CAR-2174,2. 2000s (Modern ICE),Diesel,SUV,156.0,158.7,537.3,53696
+CAR-2175,2. 2000s (Modern ICE),Diesel,Sedan,183.2,189.5,434.4,44648
+CAR-2176,2. 2000s (Modern ICE),Diesel,SUV,184.5,160.6,513.1,50420
+CAR-2177,2. 2000s (Modern ICE),Diesel,Pickup,159.3,144.9,491.5,48964
+CAR-2178,2. 2000s (Modern ICE),Diesel,SUV,158.0,163.0,485.3,60894
+CAR-2179,2. 2000s (Modern ICE),Diesel,SUV,142.2,165.1,511.8,48858
+CAR-2180,2. 2000s (Modern ICE),Diesel,SUV,191.8,173.5,481.4,56878
+CAR-2181,2. 2000s (Modern ICE),Diesel,Sedan,158.8,183.1,512.0,63339
+CAR-2182,2. 2000s (Modern ICE),Diesel,SUV,120.2,172.4,536.1,20604
+CAR-2183,2. 2000s (Modern ICE),Diesel,SUV,174.5,159.7,515.8,60848
+CAR-2184,2. 2000s (Modern ICE),Diesel,Sedan,166.7,154.6,485.7,37811
+CAR-2185,2. 2000s (Modern ICE),Diesel,Sedan,153.4,188.5,540.9,49107
+CAR-2186,2. 2000s (Modern ICE),Diesel,Sedan,171.1,163.8,447.7,62702
+CAR-2187,2. 2000s (Modern ICE),Diesel,Hatchback,152.0,165.1,589.7,51389
+CAR-2188,2. 2000s (Modern ICE),Diesel,SUV,148.3,175.4,470.0,51309
+CAR-2189,2. 2000s (Modern ICE),Diesel,SUV,142.2,168.9,427.6,38897
+CAR-2190,2. 2000s (Modern ICE),Diesel,SUV,166.1,163.4,513.1,42232
+CAR-2191,2. 2000s (Modern ICE),Diesel,Pickup,148.6,168.5,542.4,58271
+CAR-2192,2. 2000s (Modern ICE),Diesel,Sedan,170.2,161.7,437.9,61416
+CAR-2193,2. 2000s (Modern ICE),Diesel,Hatchback,140.5,180.2,458.4,68201
+CAR-2194,2. 2000s (Modern ICE),Diesel,SUV,141.1,160.1,515.7,53879
+CAR-2195,2. 2000s (Modern ICE),Diesel,Hatchback,175.0,207.3,504.4,50776
+CAR-2196,2. 2000s (Modern ICE),Diesel,Sedan,167.0,176.1,527.3,63241
+CAR-2197,2. 2000s (Modern ICE),Diesel,Hatchback,172.4,144.5,442.4,34507
+CAR-2198,2. 2000s (Modern ICE),Diesel,SUV,170.1,184.4,569.2,63217
+CAR-2199,2. 2000s (Modern ICE),Diesel,Sedan,173.5,151.9,570.9,46714
+CAR-2200,2. 2000s (Modern ICE),Diesel,SUV,173.1,194.4,546.2,54569
+CAR-2201,2. 2000s (Modern ICE),Diesel,SUV,132.9,168.3,530.5,48722
+CAR-2202,2. 2000s (Modern ICE),Diesel,Sedan,139.2,171.8,569.6,47345
+CAR-2203,2. 2000s (Modern ICE),Diesel,Pickup,182.4,186.6,506.5,63076
+CAR-2204,2. 2000s (Modern ICE),Diesel,SUV,197.5,166.3,552.1,68444
+CAR-2205,2. 2000s (Modern ICE),Diesel,Sedan,165.6,161.5,562.5,44787
+CAR-2206,2. 2000s (Modern ICE),Diesel,Sedan,142.3,169.3,537.2,61842
+CAR-2207,2. 2000s (Modern ICE),Diesel,Sedan,174.7,190.3,498.3,55037
+CAR-2208,2. 2000s (Modern ICE),Diesel,SUV,124.9,195.2,515.2,43986
+CAR-2209,2. 2000s (Modern ICE),Diesel,Hatchback,175.3,156.0,554.4,70584
+CAR-2210,2. 2000s (Modern ICE),Diesel,SUV,133.6,158.6,480.7,59728
+CAR-2211,2. 2000s (Modern ICE),Diesel,Pickup,146.3,178.8,501.2,53648
+CAR-2212,2. 2000s (Modern ICE),Diesel,Sedan,177.3,157.3,473.0,50259
+CAR-2213,2. 2000s (Modern ICE),Diesel,SUV,152.9,153.9,548.6,51386
+CAR-2214,2. 2000s (Modern ICE),Diesel,Hatchback,139.3,176.7,492.6,36639
+CAR-2215,2. 2000s (Modern ICE),Diesel,SUV,150.3,166.0,497.8,50886
+CAR-2216,2. 2000s (Modern ICE),Diesel,SUV,143.9,170.4,489.4,50715
+CAR-2217,2. 2000s (Modern ICE),Diesel,Sedan,131.8,180.7,482.8,53847
+CAR-2218,2. 2000s (Modern ICE),Diesel,SUV,174.4,148.1,542.7,66211
+CAR-2219,2. 2000s (Modern ICE),Diesel,Pickup,141.1,152.4,509.7,49966
+CAR-2220,2. 2000s (Modern ICE),Diesel,SUV,135.8,140.5,589.1,70804
+CAR-2221,2. 2000s (Modern ICE),Diesel,Pickup,149.0,174.4,561.6,61493
+CAR-2222,2. 2000s (Modern ICE),Diesel,Sedan,151.4,169.4,574.3,37595
+CAR-2223,2. 2000s (Modern ICE),Diesel,SUV,148.6,179.8,483.8,44915
+CAR-2224,2. 2000s (Modern ICE),Diesel,Hatchback,187.9,175.7,567.6,59623
+CAR-2225,2. 2000s (Modern ICE),Diesel,SUV,141.0,178.2,538.9,44784
+CAR-2226,2. 2000s (Modern ICE),Diesel,Hatchback,123.4,154.0,605.5,55361
+CAR-2227,2. 2000s (Modern ICE),Diesel,Sedan,177.8,175.5,516.9,46602
+CAR-2228,2. 2000s (Modern ICE),Diesel,Sedan,148.0,156.2,522.0,58855
+CAR-2229,2. 2000s (Modern ICE),Diesel,SUV,141.3,188.2,510.0,49493
+CAR-2230,2. 2000s (Modern ICE),Diesel,Hatchback,133.6,192.1,525.4,51757
+CAR-2231,2. 2000s (Modern ICE),Diesel,Pickup,164.4,175.0,499.9,64511
+CAR-2232,2. 2000s (Modern ICE),Diesel,Pickup,163.2,156.0,517.4,54567
+CAR-2233,2. 2000s (Modern ICE),Diesel,Sedan,151.2,175.3,510.6,79037
+CAR-2234,2. 2000s (Modern ICE),Diesel,SUV,143.4,181.2,507.8,62830
+CAR-2235,2. 2000s (Modern ICE),Diesel,SUV,135.5,178.9,492.9,43400
+CAR-2236,2. 2000s (Modern ICE),Diesel,Hatchback,141.0,167.3,481.2,61559
+CAR-2237,2. 2000s (Modern ICE),Diesel,Hatchback,148.9,178.5,550.2,59895
+CAR-2238,2. 2000s (Modern ICE),Diesel,Sedan,142.3,171.3,575.6,68866
+CAR-2239,2. 2000s (Modern ICE),Diesel,Sedan,170.3,162.8,546.6,63783
+CAR-2240,2. 2000s (Modern ICE),Diesel,Pickup,182.3,143.0,515.8,34647
+CAR-2241,2. 2000s (Modern ICE),Diesel,Hatchback,153.3,178.1,599.1,51189
+CAR-2242,2. 2000s (Modern ICE),Diesel,SUV,148.2,157.7,537.6,43885
+CAR-2243,2. 2000s (Modern ICE),Diesel,SUV,146.7,165.9,561.4,50230
+CAR-2244,2. 2000s (Modern ICE),Diesel,Hatchback,173.3,189.1,527.4,57475
+CAR-2245,2. 2000s (Modern ICE),Diesel,SUV,154.4,170.6,473.5,55080
+CAR-2246,2. 2000s (Modern ICE),Diesel,SUV,146.8,168.2,516.2,44136
+CAR-2247,2. 2000s (Modern ICE),Diesel,Sedan,145.1,135.0,568.1,52579
+CAR-2248,2. 2000s (Modern ICE),Diesel,SUV,112.3,156.6,542.3,62781
+CAR-2249,2. 2000s (Modern ICE),Diesel,Hatchback,159.6,176.4,491.4,64977
+CAR-2250,2. 2000s (Modern ICE),Diesel,SUV,176.0,141.6,570.2,53334
+CAR-2251,2. 2000s (Modern ICE),Diesel,Pickup,168.5,209.2,558.1,48385
+CAR-2252,2. 2000s (Modern ICE),Diesel,Pickup,166.7,174.0,488.0,61674
+CAR-2253,2. 2000s (Modern ICE),Diesel,Pickup,136.8,157.7,530.1,51768
+CAR-2254,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,226.0,93.8,705.3,48037
+CAR-2255,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,193.5,106.1,745.8,53345
+CAR-2256,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,213.4,105.6,702.7,69332
+CAR-2257,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,196.9,104.1,644.7,68062
+CAR-2258,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,229.0,95.1,660.2,67076
+CAR-2259,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,214.6,83.0,652.3,66413
+CAR-2260,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,211.5,90.2,657.8,42829
+CAR-2261,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,195.4,88.6,688.4,56454
+CAR-2262,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,214.8,123.9,650.5,67616
+CAR-2263,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,229.0,109.1,681.5,61892
+CAR-2264,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,207.0,88.1,642.3,61616
+CAR-2265,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,176.4,102.5,655.6,57019
+CAR-2266,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,210.2,106.5,718.5,57113
+CAR-2267,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,201.6,122.6,744.9,65289
+CAR-2268,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,236.6,101.2,625.5,76370
+CAR-2269,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,203.6,92.3,642.5,64308
+CAR-2270,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,228.8,116.3,672.5,77713
+CAR-2271,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,261.4,105.5,566.0,30843
+CAR-2272,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,240.6,120.2,740.9,29698
+CAR-2273,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,220.9,114.3,756.0,64503
+CAR-2274,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,234.1,108.6,694.1,77537
+CAR-2275,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,219.1,102.7,706.3,78132
+CAR-2276,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,225.6,133.7,707.1,67750
+CAR-2277,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,160.6,76.0,686.0,31205
+CAR-2278,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,200.6,87.8,676.9,48875
+CAR-2279,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,190.5,119.9,606.7,59440
+CAR-2280,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,221.4,98.4,606.4,50620
+CAR-2281,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,191.9,99.8,755.4,74809
+CAR-2282,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,201.6,85.0,651.9,54574
+CAR-2283,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,188.6,116.4,612.9,61722
+CAR-2284,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,267.9,104.4,643.0,58214
+CAR-2285,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,175.8,103.5,758.9,55583
+CAR-2286,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,233.4,108.6,589.5,62313
+CAR-2287,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,233.7,92.4,693.8,61959
+CAR-2288,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,219.1,119.4,696.2,34790
+CAR-2289,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,201.1,123.1,731.5,37064
+CAR-2290,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,200.4,131.8,619.6,64227
+CAR-2291,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,200.2,133.9,667.6,53674
+CAR-2292,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,157.0,112.1,726.2,61998
+CAR-2293,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,209.9,110.2,740.0,68041
+CAR-2294,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,148.5,108.7,608.8,44010
+CAR-2295,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,218.2,96.0,756.9,56202
+CAR-2296,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,171.1,94.7,672.2,65067
+CAR-2297,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,217.0,116.6,625.0,50642
+CAR-2298,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,179.2,108.2,732.9,44935
+CAR-2299,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,220.9,112.4,655.8,59812
+CAR-2300,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,212.4,81.6,701.7,62522
+CAR-2301,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,211.9,106.5,622.1,47142
+CAR-2302,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,237.9,105.2,676.8,55060
+CAR-2303,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,193.7,103.3,695.6,47558
+CAR-2304,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,213.1,114.3,633.5,63417
+CAR-2305,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,199.1,103.5,646.5,40666
+CAR-2306,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,218.1,95.7,644.4,65395
+CAR-2307,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,212.1,74.5,690.3,63719
+CAR-2308,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,203.6,113.9,716.4,46523
+CAR-2309,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,199.9,113.3,677.2,51453
+CAR-2310,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,235.0,89.2,624.9,51274
+CAR-2311,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,175.4,72.0,702.6,65729
+CAR-2312,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,224.8,97.2,678.4,56540
+CAR-2313,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,199.3,119.5,585.3,43574
+CAR-2314,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,223.7,104.5,652.3,54141
+CAR-2315,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,231.0,107.5,729.1,42806
+CAR-2316,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,228.6,106.9,648.4,41472
+CAR-2317,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,213.1,116.3,588.8,58551
+CAR-2318,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,219.1,113.9,629.7,49899
+CAR-2319,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,188.1,101.2,679.2,43039
+CAR-2320,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,205.0,98.4,674.7,40278
+CAR-2321,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,216.9,106.3,681.1,75380
+CAR-2322,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,232.5,99.7,658.7,55999
+CAR-2323,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,198.8,108.5,609.3,58828
+CAR-2324,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,188.9,89.9,667.3,70328
+CAR-2325,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,173.5,94.3,624.0,61175
+CAR-2326,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,223.6,91.7,598.0,53417
+CAR-2327,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,200.3,109.2,664.8,61306
+CAR-2328,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,217.8,108.8,602.9,47106
+CAR-2329,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,152.8,105.3,731.7,73474
+CAR-2330,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,195.2,68.9,758.1,45182
+CAR-2331,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,223.7,106.0,636.6,45285
+CAR-2332,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,192.7,95.9,665.0,52901
+CAR-2333,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,223.3,87.8,715.3,61334
+CAR-2334,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,254.3,110.5,700.0,39789
+CAR-2335,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,200.6,97.1,690.1,54702
+CAR-2336,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,189.6,86.5,635.4,60733
+CAR-2337,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,213.9,116.3,720.7,50381
+CAR-2338,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,223.0,84.1,676.4,56263
+CAR-2339,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,209.8,120.9,634.0,68975
+CAR-2340,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,206.7,117.4,696.0,33288
+CAR-2341,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,224.3,102.5,660.9,36459
+CAR-2342,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,226.4,108.5,699.1,61171
+CAR-2343,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,197.0,114.8,674.2,28956
+CAR-2344,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,235.3,122.4,673.4,42551
+CAR-2345,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,234.1,98.3,670.2,54749
+CAR-2346,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,207.4,95.9,636.3,42947
+CAR-2347,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,185.5,104.3,676.0,61152
+CAR-2348,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,223.9,102.0,589.8,52936
+CAR-2349,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,214.5,92.9,733.6,60588
+CAR-2350,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,210.4,83.6,673.8,57988
+CAR-2351,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,230.4,105.0,662.0,38221
+CAR-2352,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,224.1,123.3,653.1,70039
+CAR-2353,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,190.9,119.6,753.1,54383
+CAR-2354,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,191.4,88.4,694.6,70536
+CAR-2355,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,224.6,125.4,697.5,58616
+CAR-2356,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,209.7,98.4,720.3,66122
+CAR-2357,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,218.8,99.9,647.7,53719
+CAR-2358,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,214.8,95.8,679.0,33901
+CAR-2359,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,236.8,91.6,697.5,48918
+CAR-2360,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,202.5,99.6,673.4,42222
+CAR-2361,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,214.0,98.1,709.6,60905
+CAR-2362,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,226.1,102.5,621.1,74534
+CAR-2363,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,220.8,84.7,641.8,61145
+CAR-2364,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,226.7,138.4,710.6,62456
+CAR-2365,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,197.0,94.5,657.3,52262
+CAR-2366,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,203.0,106.5,674.5,58840
+CAR-2367,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,210.9,122.7,676.5,73684
+CAR-2368,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,199.2,119.8,667.4,30669
+CAR-2369,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,216.3,103.5,638.6,40201
+CAR-2370,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,201.7,118.8,688.7,55113
+CAR-2371,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,175.6,102.5,695.3,53133
+CAR-2372,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,187.2,114.8,707.0,67292
+CAR-2373,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,183.9,103.9,606.5,33843
+CAR-2374,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,189.5,119.9,649.5,39004
+CAR-2375,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,184.9,109.6,700.1,42975
+CAR-2376,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,193.6,112.1,681.1,54822
+CAR-2377,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,234.1,133.6,568.9,46832
+CAR-2378,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,211.9,83.1,634.8,63037
+CAR-2379,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,199.1,124.6,668.9,52110
+CAR-2380,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,199.1,105.4,758.4,35695
+CAR-2381,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,181.9,101.6,712.7,40524
+CAR-2382,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,214.6,113.2,647.1,56222
+CAR-2383,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,191.8,114.2,643.5,65321
+CAR-2384,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,167.3,103.5,649.8,39127
+CAR-2385,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,202.8,101.2,655.0,85945
+CAR-2386,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,182.3,114.0,665.0,66341
+CAR-2387,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,226.0,119.3,715.8,40392
+CAR-2388,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,229.2,102.1,657.3,46179
+CAR-2389,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,208.0,109.4,795.5,59951
+CAR-2390,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,204.1,106.5,609.2,30457
+CAR-2391,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,245.5,116.9,650.2,41684
+CAR-2392,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,225.6,107.9,804.3,68832
+CAR-2393,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,225.7,113.3,609.6,61612
+CAR-2394,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,212.1,95.6,683.1,59683
+CAR-2395,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,193.7,85.2,662.0,62885
+CAR-2396,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,221.6,112.3,623.0,69126
+CAR-2397,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,237.3,89.1,690.3,49116
+CAR-2398,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,208.9,108.0,688.6,63694
+CAR-2399,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,185.3,106.2,662.9,62856
+CAR-2400,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,182.7,118.4,703.4,42150
+CAR-2401,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,211.5,125.2,744.1,71332
+CAR-2402,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,247.3,113.0,708.3,67150
+CAR-2403,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,200.3,88.6,665.1,63223
+CAR-2404,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,187.3,104.4,590.9,60751
+CAR-2405,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,207.6,109.5,702.8,51499
+CAR-2406,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,223.8,107.4,620.6,67786
+CAR-2407,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,232.2,94.1,639.8,59159
+CAR-2408,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,180.6,89.4,597.3,67362
+CAR-2409,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,213.6,97.0,696.8,68274
+CAR-2410,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,206.8,106.3,668.8,53278
+CAR-2411,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,223.4,111.9,695.8,42891
+CAR-2412,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,201.5,103.5,640.7,49953
+CAR-2413,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,218.9,100.2,586.4,67240
+CAR-2414,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,228.4,103.4,663.9,70776
+CAR-2415,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,204.2,106.8,611.4,62984
+CAR-2416,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,187.3,110.6,550.8,76827
+CAR-2417,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,197.3,115.9,695.0,86616
+CAR-2418,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,205.0,92.5,746.9,53218
+CAR-2419,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,190.2,104.7,642.7,51563
+CAR-2420,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,181.0,96.0,659.3,43375
+CAR-2421,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,204.0,90.5,623.7,51217
+CAR-2422,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,251.8,99.5,649.8,53150
+CAR-2423,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,189.1,94.8,683.8,60524
+CAR-2424,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,175.8,102.9,677.1,48456
+CAR-2425,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,224.1,102.6,649.4,82225
+CAR-2426,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,199.1,91.5,717.4,49829
+CAR-2427,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,200.4,81.4,663.5,59083
+CAR-2428,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,227.0,105.5,748.9,47815
+CAR-2429,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,211.2,101.8,648.2,55018
+CAR-2430,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,176.4,104.9,641.7,63802
+CAR-2431,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,204.6,93.9,692.4,27921
+CAR-2432,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,217.9,92.7,710.4,64646
+CAR-2433,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,205.3,80.4,678.1,50133
+CAR-2434,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,237.6,95.0,622.1,57001
+CAR-2435,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,230.2,108.0,619.9,39331
+CAR-2436,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,222.0,114.0,686.1,54739
+CAR-2437,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,202.4,104.6,610.8,66495
+CAR-2438,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,186.4,97.8,711.3,60144
+CAR-2439,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,222.5,93.2,615.8,71151
+CAR-2440,3. 2010s (Hybrid Shift),Hybrid (HEV),Sedan,216.2,105.3,627.2,78853
+CAR-2441,3. 2010s (Hybrid Shift),Hybrid (HEV),Hatchback,223.0,94.5,642.7,61811
+CAR-2442,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,183.6,98.6,635.0,35215
+CAR-2443,3. 2010s (Hybrid Shift),Hybrid (HEV),Pickup,249.4,121.3,641.6,57662
+CAR-2444,3. 2010s (Hybrid Shift),Hybrid (HEV),SUV,210.5,126.4,623.1,55144
+CAR-2445,4. 2020s (EV Era),Battery EV (BEV),Sedan,354.8,0.0,629.0,65579
+CAR-2446,4. 2020s (EV Era),Battery EV (BEV),Sedan,308.9,0.0,596.5,57751
+CAR-2447,4. 2020s (EV Era),Battery EV (BEV),SUV,323.4,0.0,605.0,43477
+CAR-2448,4. 2020s (EV Era),Battery EV (BEV),Hatchback,321.0,0.0,561.0,50900
+CAR-2449,4. 2020s (EV Era),Battery EV (BEV),Pickup,316.7,0.0,520.8,72614
+CAR-2450,4. 2020s (EV Era),Battery EV (BEV),Hatchback,276.9,0.0,483.3,50938
+CAR-2451,4. 2020s (EV Era),Battery EV (BEV),SUV,343.4,0.0,562.1,58238
+CAR-2452,4. 2020s (EV Era),Battery EV (BEV),Sedan,293.9,0.0,500.9,52936
+CAR-2453,4. 2020s (EV Era),Battery EV (BEV),SUV,340.9,0.0,608.7,55757
+CAR-2454,4. 2020s (EV Era),Battery EV (BEV),SUV,349.6,0.0,515.5,69719
+CAR-2455,4. 2020s (EV Era),Battery EV (BEV),SUV,337.3,0.0,560.5,72026
+CAR-2456,4. 2020s (EV Era),Battery EV (BEV),Hatchback,354.7,0.0,577.0,48257
+CAR-2457,4. 2020s (EV Era),Battery EV (BEV),SUV,293.3,0.0,577.6,58702
+CAR-2458,4. 2020s (EV Era),Battery EV (BEV),Pickup,287.2,0.0,573.7,51633
+CAR-2459,4. 2020s (EV Era),Battery EV (BEV),Sedan,287.0,0.0,534.3,51950
+CAR-2460,4. 2020s (EV Era),Battery EV (BEV),Hatchback,348.3,0.0,474.0,69925
+CAR-2461,4. 2020s (EV Era),Battery EV (BEV),Sedan,303.2,0.0,494.0,58296
+CAR-2462,4. 2020s (EV Era),Battery EV (BEV),SUV,339.5,0.0,602.1,46500
+CAR-2463,4. 2020s (EV Era),Battery EV (BEV),Hatchback,331.3,0.0,538.1,62178
+CAR-2464,4. 2020s (EV Era),Battery EV (BEV),Pickup,322.4,0.0,601.5,64325
+CAR-2465,4. 2020s (EV Era),Battery EV (BEV),Pickup,338.8,0.0,541.5,50874
+CAR-2466,4. 2020s (EV Era),Battery EV (BEV),SUV,289.8,0.0,613.9,59263
+CAR-2467,4. 2020s (EV Era),Battery EV (BEV),Sedan,300.7,0.0,571.8,71852
+CAR-2468,4. 2020s (EV Era),Battery EV (BEV),Hatchback,351.0,0.0,576.0,48090
+CAR-2469,4. 2020s (EV Era),Battery EV (BEV),Pickup,350.4,0.0,525.5,58695
+CAR-2470,4. 2020s (EV Era),Battery EV (BEV),SUV,365.9,0.0,536.7,66477
+CAR-2471,4. 2020s (EV Era),Battery EV (BEV),SUV,331.0,0.0,571.1,56895
+CAR-2472,4. 2020s (EV Era),Battery EV (BEV),Hatchback,298.8,0.0,564.4,56588
+CAR-2473,4. 2020s (EV Era),Battery EV (BEV),SUV,337.1,0.0,589.7,54989
+CAR-2474,4. 2020s (EV Era),Battery EV (BEV),Sedan,309.9,0.0,594.9,64795
+CAR-2475,4. 2020s (EV Era),Battery EV (BEV),SUV,307.9,0.0,558.6,53468
+CAR-2476,4. 2020s (EV Era),Battery EV (BEV),Sedan,264.6,0.0,614.9,56319
+CAR-2477,4. 2020s (EV Era),Battery EV (BEV),Sedan,249.5,0.0,544.7,62975
+CAR-2478,4. 2020s (EV Era),Battery EV (BEV),Pickup,250.6,0.0,536.3,70190
+CAR-2479,4. 2020s (EV Era),Battery EV (BEV),Hatchback,311.5,0.0,555.8,81520
+CAR-2480,4. 2020s (EV Era),Battery EV (BEV),Hatchback,373.1,0.0,580.9,60370
+CAR-2481,4. 2020s (EV Era),Battery EV (BEV),Pickup,349.2,0.0,670.6,62209
+CAR-2482,4. 2020s (EV Era),Battery EV (BEV),SUV,328.6,0.0,572.9,54583
+CAR-2483,4. 2020s (EV Era),Battery EV (BEV),SUV,276.9,0.0,551.3,66080
+CAR-2484,4. 2020s (EV Era),Battery EV (BEV),Pickup,339.9,0.0,552.3,52584
+CAR-2485,4. 2020s (EV Era),Battery EV (BEV),SUV,284.8,0.0,521.2,57882
+CAR-2486,4. 2020s (EV Era),Battery EV (BEV),Pickup,279.5,0.0,548.0,60000
+CAR-2487,4. 2020s (EV Era),Battery EV (BEV),Hatchback,324.7,0.0,490.8,69014
+CAR-2488,4. 2020s (EV Era),Battery EV (BEV),Sedan,293.3,0.0,570.1,66675
+CAR-2489,4. 2020s (EV Era),Battery EV (BEV),Sedan,346.4,0.0,606.3,63047
+CAR-2490,4. 2020s (EV Era),Battery EV (BEV),SUV,311.2,0.0,535.9,48561
+CAR-2491,4. 2020s (EV Era),Battery EV (BEV),SUV,271.6,0.0,568.2,75307
+CAR-2492,4. 2020s (EV Era),Battery EV (BEV),Sedan,346.5,0.0,562.4,67511
+CAR-2493,4. 2020s (EV Era),Battery EV (BEV),Hatchback,277.1,0.0,569.0,55140
+CAR-2494,4. 2020s (EV Era),Battery EV (BEV),Pickup,296.6,0.0,575.8,69120
+CAR-2495,4. 2020s (EV Era),Battery EV (BEV),Hatchback,334.6,0.0,520.4,46192
+CAR-2496,4. 2020s (EV Era),Battery EV (BEV),Sedan,348.0,0.0,535.8,47129
+CAR-2497,4. 2020s (EV Era),Battery EV (BEV),Hatchback,375.9,0.0,606.6,35401
+CAR-2498,4. 2020s (EV Era),Battery EV (BEV),Pickup,409.4,0.0,538.6,61749
+CAR-2499,4. 2020s (EV Era),Battery EV (BEV),Sedan,345.2,0.0,519.0,64007
+CAR-2500,4. 2020s (EV Era),Battery EV (BEV),Pickup,299.2,0.0,516.5,64878
+CAR-2501,4. 2020s (EV Era),Battery EV (BEV),Sedan,355.6,0.0,562.4,42469
+CAR-2502,4. 2020s (EV Era),Battery EV (BEV),Sedan,318.6,0.0,502.9,69136
+CAR-2503,4. 2020s (EV Era),Battery EV (BEV),Pickup,297.9,0.0,499.7,37704
+CAR-2504,4. 2020s (EV Era),Battery EV (BEV),SUV,354.5,0.0,542.0,102578
+CAR-2505,4. 2020s (EV Era),Battery EV (BEV),SUV,278.2,0.0,536.2,55556
+CAR-2506,4. 2020s (EV Era),Battery EV (BEV),Hatchback,313.9,0.0,562.0,57687
+CAR-2507,4. 2020s (EV Era),Battery EV (BEV),Hatchback,328.9,0.0,606.7,67530
+CAR-2508,4. 2020s (EV Era),Battery EV (BEV),Pickup,300.1,0.0,473.6,56068
+CAR-2509,4. 2020s (EV Era),Battery EV (BEV),Hatchback,351.8,0.0,577.9,46274
+CAR-2510,4. 2020s (EV Era),Battery EV (BEV),Sedan,355.0,0.0,549.5,52399
+CAR-2511,4. 2020s (EV Era),Battery EV (BEV),Sedan,316.7,0.0,564.8,51335
+CAR-2512,4. 2020s (EV Era),Battery EV (BEV),SUV,370.0,0.0,542.1,71110
+CAR-2513,4. 2020s (EV Era),Battery EV (BEV),SUV,320.0,0.0,536.3,17203
+CAR-2514,4. 2020s (EV Era),Battery EV (BEV),Hatchback,388.4,0.0,454.3,58265
+CAR-2515,4. 2020s (EV Era),Battery EV (BEV),Pickup,311.9,0.0,517.7,37775
+CAR-2516,4. 2020s (EV Era),Battery EV (BEV),Pickup,279.6,0.0,533.0,50513
+CAR-2517,4. 2020s (EV Era),Battery EV (BEV),SUV,233.8,0.0,563.4,53363
+CAR-2518,4. 2020s (EV Era),Battery EV (BEV),Hatchback,311.4,0.0,568.4,48443
+CAR-2519,4. 2020s (EV Era),Battery EV (BEV),SUV,292.8,0.0,508.7,55111
+CAR-2520,4. 2020s (EV Era),Battery EV (BEV),Hatchback,295.3,0.0,573.9,64452
+CAR-2521,4. 2020s (EV Era),Battery EV (BEV),Sedan,324.5,0.0,609.2,42822
+CAR-2522,4. 2020s (EV Era),Battery EV (BEV),Hatchback,330.1,0.0,545.7,67689
+CAR-2523,4. 2020s (EV Era),Battery EV (BEV),Hatchback,333.0,0.0,582.8,51707
+CAR-2524,4. 2020s (EV Era),Battery EV (BEV),Hatchback,396.7,0.0,625.9,75565
+CAR-2525,4. 2020s (EV Era),Battery EV (BEV),Sedan,375.5,0.0,571.5,49972
+CAR-2526,4. 2020s (EV Era),Battery EV (BEV),SUV,327.5,0.0,512.6,56090
+CAR-2527,4. 2020s (EV Era),Battery EV (BEV),Hatchback,297.2,0.0,566.3,69681
+CAR-2528,4. 2020s (EV Era),Battery EV (BEV),Pickup,297.1,0.0,514.5,69394
+CAR-2529,4. 2020s (EV Era),Battery EV (BEV),SUV,294.8,0.0,628.2,58523
+CAR-2530,4. 2020s (EV Era),Battery EV (BEV),SUV,320.9,0.0,570.6,89283
+CAR-2531,4. 2020s (EV Era),Battery EV (BEV),SUV,370.1,0.0,487.8,77392
+CAR-2532,4. 2020s (EV Era),Battery EV (BEV),Sedan,322.6,0.0,514.1,51823
+CAR-2533,4. 2020s (EV Era),Battery EV (BEV),SUV,307.4,0.0,551.8,70580
+CAR-2534,4. 2020s (EV Era),Battery EV (BEV),Sedan,362.6,0.0,557.0,49559
+CAR-2535,4. 2020s (EV Era),Battery EV (BEV),SUV,284.0,0.0,613.5,66580
+CAR-2536,4. 2020s (EV Era),Battery EV (BEV),SUV,340.4,0.0,560.4,60681
+CAR-2537,4. 2020s (EV Era),Battery EV (BEV),Pickup,297.0,0.0,555.5,55480
+CAR-2538,4. 2020s (EV Era),Battery EV (BEV),SUV,291.9,0.0,576.0,65721
+CAR-2539,4. 2020s (EV Era),Battery EV (BEV),Hatchback,366.3,0.0,627.3,63397
+CAR-2540,4. 2020s (EV Era),Battery EV (BEV),SUV,343.1,0.0,638.7,49969
+CAR-2541,4. 2020s (EV Era),Battery EV (BEV),Hatchback,316.9,0.0,630.1,64470
+CAR-2542,4. 2020s (EV Era),Battery EV (BEV),Hatchback,324.6,0.0,517.3,50757
+CAR-2543,4. 2020s (EV Era),Battery EV (BEV),Pickup,330.2,0.0,603.3,43003
+CAR-2544,4. 2020s (EV Era),Battery EV (BEV),SUV,352.4,0.0,565.8,83367
+CAR-2545,4. 2020s (EV Era),Battery EV (BEV),Pickup,334.2,0.0,596.2,62720
+CAR-2546,4. 2020s (EV Era),Battery EV (BEV),Sedan,283.6,0.0,644.1,60341
+CAR-2547,4. 2020s (EV Era),Battery EV (BEV),Sedan,363.5,0.0,624.3,61409
+CAR-2548,4. 2020s (EV Era),Battery EV (BEV),Pickup,345.3,0.0,551.1,71286
+CAR-2549,4. 2020s (EV Era),Battery EV (BEV),Sedan,355.4,0.0,625.0,56057
+CAR-2550,4. 2020s (EV Era),Battery EV (BEV),Hatchback,288.0,0.0,554.6,70785
+CAR-2551,4. 2020s (EV Era),Battery EV (BEV),Hatchback,387.6,0.0,467.7,62137
+CAR-2552,4. 2020s (EV Era),Battery EV (BEV),SUV,374.0,0.0,576.4,81128
+CAR-2553,4. 2020s (EV Era),Battery EV (BEV),SUV,268.5,0.0,530.7,49345
+CAR-2554,4. 2020s (EV Era),Battery EV (BEV),SUV,350.4,0.0,551.5,55665
+CAR-2555,4. 2020s (EV Era),Battery EV (BEV),SUV,336.4,0.0,580.0,67075
+CAR-2556,4. 2020s (EV Era),Battery EV (BEV),SUV,349.8,0.0,605.0,38629
+CAR-2557,4. 2020s (EV Era),Battery EV (BEV),SUV,301.8,0.0,629.1,57587
+CAR-2558,4. 2020s (EV Era),Battery EV (BEV),Sedan,379.5,0.0,522.6,67345
+CAR-2559,4. 2020s (EV Era),Battery EV (BEV),Hatchback,333.7,0.0,532.1,45751
+CAR-2560,4. 2020s (EV Era),Battery EV (BEV),Pickup,380.3,0.0,580.2,65578
+CAR-2561,4. 2020s (EV Era),Battery EV (BEV),Hatchback,354.4,0.0,507.4,53594
+CAR-2562,4. 2020s (EV Era),Battery EV (BEV),SUV,315.1,0.0,513.2,79590
+CAR-2563,4. 2020s (EV Era),Battery EV (BEV),SUV,307.9,0.0,568.7,85856
+CAR-2564,4. 2020s (EV Era),Battery EV (BEV),Pickup,326.3,0.0,521.2,66376
+CAR-2565,4. 2020s (EV Era),Battery EV (BEV),SUV,393.4,0.0,557.4,53652
+CAR-2566,4. 2020s (EV Era),Battery EV (BEV),Pickup,361.0,0.0,550.9,41766
+CAR-2567,4. 2020s (EV Era),Battery EV (BEV),Sedan,398.8,0.0,592.0,65223
+CAR-2568,4. 2020s (EV Era),Battery EV (BEV),Sedan,374.8,0.0,601.0,68181
+CAR-2569,4. 2020s (EV Era),Battery EV (BEV),Hatchback,286.3,0.0,485.2,57366
+CAR-2570,4. 2020s (EV Era),Battery EV (BEV),SUV,265.6,0.0,540.0,49512
+CAR-2571,4. 2020s (EV Era),Battery EV (BEV),Hatchback,291.9,0.0,598.5,46301
+CAR-2572,4. 2020s (EV Era),Battery EV (BEV),Sedan,253.4,0.0,514.2,55016
+CAR-2573,4. 2020s (EV Era),Battery EV (BEV),SUV,330.6,0.0,582.7,58993
+CAR-2574,4. 2020s (EV Era),Battery EV (BEV),SUV,317.7,0.0,486.1,63076
+CAR-2575,4. 2020s (EV Era),Battery EV (BEV),Pickup,374.2,0.0,595.0,60036
+CAR-2576,4. 2020s (EV Era),Battery EV (BEV),Hatchback,276.2,0.0,540.4,82895
+CAR-2577,4. 2020s (EV Era),Battery EV (BEV),SUV,349.1,0.0,575.3,68186
+CAR-2578,4. 2020s (EV Era),Battery EV (BEV),SUV,358.6,0.0,605.8,53892
+CAR-2579,4. 2020s (EV Era),Battery EV (BEV),SUV,315.1,0.0,529.2,57989
+CAR-2580,4. 2020s (EV Era),Battery EV (BEV),Hatchback,365.8,0.0,600.6,73990
+CAR-2581,4. 2020s (EV Era),Battery EV (BEV),Pickup,259.3,0.0,594.4,62482
+CAR-2582,4. 2020s (EV Era),Battery EV (BEV),Pickup,327.6,0.0,511.3,66373
+CAR-2583,4. 2020s (EV Era),Battery EV (BEV),SUV,298.5,0.0,613.3,37350
+CAR-2584,4. 2020s (EV Era),Battery EV (BEV),Sedan,321.8,0.0,591.3,54068
+CAR-2585,4. 2020s (EV Era),Battery EV (BEV),Pickup,275.0,0.0,637.6,46891
+CAR-2586,4. 2020s (EV Era),Battery EV (BEV),SUV,347.1,0.0,577.8,49138
+CAR-2587,4. 2020s (EV Era),Battery EV (BEV),Sedan,338.4,0.0,635.9,44168
+CAR-2588,4. 2020s (EV Era),Battery EV (BEV),Hatchback,320.7,0.0,555.7,51654
+CAR-2589,4. 2020s (EV Era),Battery EV (BEV),SUV,401.3,0.0,564.8,26274
+CAR-2590,4. 2020s (EV Era),Battery EV (BEV),SUV,329.9,0.0,519.0,69068
+CAR-2591,4. 2020s (EV Era),Battery EV (BEV),Sedan,289.3,0.0,541.4,68002
+CAR-2592,4. 2020s (EV Era),Battery EV (BEV),SUV,380.4,0.0,598.4,55678
+CAR-2593,4. 2020s (EV Era),Battery EV (BEV),Hatchback,337.6,0.0,572.1,78899
+CAR-2594,4. 2020s (EV Era),Battery EV (BEV),Sedan,256.6,0.0,567.7,41721
+CAR-2595,4. 2020s (EV Era),Battery EV (BEV),SUV,353.4,0.0,537.3,59887
+CAR-2596,4. 2020s (EV Era),Battery EV (BEV),SUV,335.5,0.0,571.9,49499
+CAR-2597,4. 2020s (EV Era),Battery EV (BEV),Sedan,339.4,0.0,653.7,68597
+CAR-2598,4. 2020s (EV Era),Battery EV (BEV),Sedan,387.9,0.0,534.5,47277
+CAR-2599,4. 2020s (EV Era),Battery EV (BEV),SUV,368.4,0.0,591.9,53961
+CAR-2600,4. 2020s (EV Era),Battery EV (BEV),Pickup,320.6,0.0,544.6,75697
