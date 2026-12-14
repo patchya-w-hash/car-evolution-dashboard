@@ -5,7 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score
+from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 from sklearn.model_selection import train_test_split
 import streamlit as st
 
@@ -23,6 +23,13 @@ DECADE_ORDER = [
     "4. 2020s (EV Era)",
 ]
 
+POWERTRAIN_ORDER = [
+    "Gasoline",
+    "Diesel",
+    "Hybrid (HEV)",
+    "Battery EV (BEV)",
+]
+
 POWERTRAIN_COLORS = {
     "Gasoline": "#64748B",
     "Diesel": "#D97706",
@@ -35,6 +42,20 @@ BODY_COLORS = {
     "Sedan": "#0284C7",
     "Pickup": "#D97706",
     "Hatchback": "#10B981",
+}
+
+FEATURE_COLS = [
+    "horsepower_hp",
+    "emission_co2_g_km",
+    "avg_range_km",
+    "annual_sales_units",
+]
+
+FEATURE_LABELS = {
+    "horsepower_hp": "Horsepower (HP)",
+    "emission_co2_g_km": "CO2 Emission (g/km)",
+    "avg_range_km": "Avg Range (km)",
+    "annual_sales_units": "Annual Sales (Units)",
 }
 
 DATA_PATH = Path(__file__).resolve().parent / "automotive_evolution_clean.csv"
@@ -50,23 +71,10 @@ def load_data(path: Path) -> pd.DataFrame:
     return df
 
 
-@st.cache_data
-def train_powertrain_classifier(df: pd.DataFrame) -> tuple[float, pd.DataFrame]:
-    """Train a RandomForestClassifier to classify powertrain and return test accuracy and feature importances."""
-    feature_cols = [
-        "horsepower_hp",
-        "emission_co2_g_km",
-        "avg_range_km",
-        "annual_sales_units",
-    ]
-    feature_labels = {
-        "horsepower_hp": "Horsepower (HP)",
-        "emission_co2_g_km": "CO2 Emission (g/km)",
-        "avg_range_km": "Avg Range (km)",
-        "annual_sales_units": "Annual Sales (Units)",
-    }
-
-    X = df[feature_cols]
+@st.cache_resource
+def train_powertrain_model(df: pd.DataFrame) -> dict:
+    """Train RandomForestClassifier on powertrain and compute full evaluation metrics."""
+    X = df[FEATURE_COLS]
     y = df["powertrain"].astype(str)
 
     X_train, X_test, y_train, y_test = train_test_split(
@@ -75,16 +83,89 @@ def train_powertrain_classifier(df: pd.DataFrame) -> tuple[float, pd.DataFrame]:
 
     clf = RandomForestClassifier(n_estimators=100, random_state=42)
     clf.fit(X_train, y_train)
-    accuracy = float(accuracy_score(y_test, clf.predict(X_test)))
+    y_pred = clf.predict(X_test)
+
+    accuracy = float(accuracy_score(y_test, y_pred))
+
+    report_dict = classification_report(
+        y_test,
+        y_pred,
+        labels=POWERTRAIN_ORDER,
+        output_dict=True,
+        zero_division=0,
+    )
+
+    eval_rows = []
+    for key in [*POWERTRAIN_ORDER, "macro avg", "weighted avg"]:
+        if key in report_dict:
+            metrics = report_dict[key]
+            eval_rows.append(
+                {
+                    "Class / Summary": key,
+                    "Precision": float(metrics["precision"]),
+                    "Recall": float(metrics["recall"]),
+                    "F1-Score": float(metrics["f1-score"]),
+                    "Support": int(metrics["support"]),
+                }
+            )
+    eval_df = pd.DataFrame(eval_rows)
+
+    cm = confusion_matrix(y_test, y_pred, labels=POWERTRAIN_ORDER)
+    cm_df = pd.DataFrame(cm, index=POWERTRAIN_ORDER, columns=POWERTRAIN_ORDER)
 
     importance_df = pd.DataFrame(
         {
-            "Feature": [feature_labels[col] for col in feature_cols],
+            "Feature": [FEATURE_LABELS[col] for col in FEATURE_COLS],
             "Importance (%)": clf.feature_importances_ * 100.0,
         }
     ).sort_values("Importance (%)", ascending=True)
 
-    return accuracy, importance_df
+    return {
+        "model": clf,
+        "accuracy": accuracy,
+        "macro_precision": float(report_dict["macro avg"]["precision"]),
+        "macro_recall": float(report_dict["macro avg"]["recall"]),
+        "macro_f1": float(report_dict["macro avg"]["f1-score"]),
+        "eval_df": eval_df,
+        "cm_df": cm_df,
+        "importance_df": importance_df,
+        "test_size": len(y_test),
+    }
+
+
+def render_project_overview(df: pd.DataFrame) -> None:
+    """Render project objectives, target stakeholders, and dataset overview cards."""
+    col_obj, col_users, col_data = st.columns(3)
+
+    with col_obj.container(border=True, height="stretch"):
+        st.markdown("#### :material/flag: วัตถุประสงค์ (Project Objectives)")
+        st.markdown(
+            "- วิเคราะห์วิวัฒนาการอุตสาหกรรมยานยนต์ข้าม 4 ทศวรรษ (1990s–2020s) "
+            "จากเครื่องยนต์สันดาป (ICE) สู่รถยนต์ไฟฟ้า (BEV)\n"
+            "- เปรียบเทียบแนวโน้ม **กำลังแรงม้า (HP)**, **การปล่อยก๊าซ CO2**, "
+            "**ระยะทางวิ่งเฉลี่ย** และ **ยอดจำหน่าย** ตามรูปทรงรถยนต์\n"
+            "- พัฒนาและประเมินผลแบบจำลอง **Random Forest** เพื่อจำแนกประเภทขุมพลังรถยนต์"
+        )
+
+    with col_users.container(border=True, height="stretch"):
+        st.markdown("#### :material/groups: กลุ่มผู้ใช้งานเป้าหมาย (Target Users)")
+        st.markdown(
+            "- **ผู้ผลิตรถยนต์**: วางแผนสายการผลิตและพัฒนาสมรรถนะขุมพลังสะอาด\n"
+            "- **ผู้กำหนดนโยบายสิ่งแวดล้อม**: ติดตามการลด CO2 และออกแบบมาตรการส่งเสริม EV\n"
+            "- **ผู้บริโภค**: เปรียบเทียบแรงม้า ระยะทางวิ่ง และความยั่งยืนก่อนตัดสินใจซื้อ\n"
+            "- **ผู้ประกอบการโครงสร้างพื้นฐาน EV**: วางแผนขยายสถานีชาร์จตามการเติบโตของ BEV"
+        )
+
+    with col_data.container(border=True, height="stretch"):
+        st.markdown("#### :material/database: แหล่งที่มาของชุดข้อมูล (Dataset Overview)")
+        era_count = df["decade_era"].nunique()
+        body_list = ", ".join(sorted(df["body_type"].unique().tolist()))
+        st.markdown(
+            f"- **ไฟล์ข้อมูล**: `automotive_evolution_clean.csv` (**{len(df):,} รุ่น**, {df.shape[1]} คอลัมน์)\n"
+            f"- **ช่วงเวลา**: ครอบคลุม **{era_count} ทศวรรษ** (1990s Gasoline, 2000s Diesel, "
+            "2010s Hybrid HEV, 2020s Battery EV)\n"
+            f"- **รูปทรงรถยนต์**: {body_list} (ข้อมูลครบถ้วน 0 ค่าว่าง)"
+        )
 
 
 def build_decade_combo_chart(df: pd.DataFrame) -> go.Figure:
@@ -259,15 +340,267 @@ def build_feature_importance_chart(
     return fig
 
 
+def build_confusion_matrix_chart(cm_df: pd.DataFrame) -> go.Figure:
+    """Build a Plotly heatmap for the Random Forest confusion matrix."""
+    fig = px.imshow(
+        cm_df,
+        text_auto=True,
+        color_continuous_scale="Teal",
+        labels=dict(x="Predicted Powertrain", y="Actual Powertrain", color="Count"),
+        title="Confusion Matrix (Test Set: 120 Models)",
+        aspect="auto",
+    )
+    fig.update_traces(
+        hovertemplate=(
+            "Actual: %{y}<br>"
+            "Predicted: %{x}<br>"
+            "Count: %{z}<extra></extra>"
+        )
+    )
+    fig.update_layout(
+        margin=dict(t=60, b=40, l=20, r=20),
+        coloraxis_showscale=False,
+    )
+    fig.update_xaxes(side="bottom")
+    return fig
+
+
+def render_storytelling_section(df: pd.DataFrame) -> None:
+    """Render data storytelling section with computed key findings and stakeholder recommendations."""
+    era_stats = (
+        df.groupby("decade_era", observed=True)
+        .agg(
+            avg_hp=("horsepower_hp", "mean"),
+            avg_co2=("emission_co2_g_km", "mean"),
+            avg_range=("avg_range_km", "mean"),
+            avg_sales=("annual_sales_units", "mean"),
+        )
+    )
+    top_body = (
+        df.groupby("body_type")["annual_sales_units"]
+        .sum()
+        .sort_values(ascending=False)
+    )
+    hp_90s = float(era_stats.loc["1. 1990s (ICE Era)", "avg_hp"])
+    hp_20s = float(era_stats.loc["4. 2020s (EV Era)", "avg_hp"])
+    co2_90s = float(era_stats.loc["1. 1990s (ICE Era)", "avg_co2"])
+    co2_10s = float(era_stats.loc["3. 2010s (Hybrid Shift)", "avg_co2"])
+    co2_20s = float(era_stats.loc["4. 2020s (EV Era)", "avg_co2"])
+    range_10s = float(era_stats.loc["3. 2010s (Hybrid Shift)", "avg_range"])
+    range_20s = float(era_stats.loc["4. 2020s (EV Era)", "avg_range"])
+    sales_20s = float(era_stats.loc["4. 2020s (EV Era)", "avg_sales"])
+    hp_ratio = hp_20s / hp_90s if hp_90s > 0 else 0.0
+
+    st.subheader(":material/auto_stories: การเล่าเรื่องด้วยข้อมูลและข้อเสนอแนะเชิงกลยุทธ์ (Data Storytelling)")
+    col_find, col_rec = st.columns(2)
+
+    with col_find.container(border=True, height="stretch"):
+        st.markdown("#### :material/lightbulb: ข้อค้นพบที่สำคัญ (Key Findings)")
+        st.markdown(
+            f"- **แรงม้าพุ่งขึ้นสวนทาง CO2 ที่ลดลงสู่ศูนย์**: กำลังแรงม้าเฉลี่ยเพิ่มขึ้น **{hp_ratio:.2f} เท่า** "
+            f"จาก **{hp_90s:.1f} HP** ในยุค 1990s (Gasoline) สู่ **{hp_20s:.1f} HP** ในยุค 2020s (Battery EV) "
+            f"ขณะเดียวกันค่า CO2 เฉลี่ยลดลงต่อเนื่องจาก **{co2_90s:.1f} g/km** → **{co2_10s:.1f} g/km** "
+            f"(Hybrid HEV) จนถึง **{co2_20s:.1f} g/km** ในยุค BEV\n"
+            f"- **จุดเปลี่ยนผ่านสำคัญของขุมพลัง**: ยุค Hybrid (HEV) ทำระยะทางวิ่งเฉลี่ยสูงสุด (**{range_10s:.1f} km**) "
+            f"ก่อนที่ยุค Battery EV จะก้าวขึ้นมาเป็นกลุ่มที่มียอดขายเฉลี่ยต่อรุ่นสูงที่สุดในประวัติศาสตร์ "
+            f"(**{sales_20s:,.0f} คัน/รุ่น** ด้วยระยะทางวิ่งเฉลี่ย **{range_20s:.1f} km**)\n"
+            f"- **ความนิยมตามรูปทรงรถยนต์**: **{top_body.index[0]}** ครองยอดจำหน่ายสะสมสูงสุด "
+            f"(**{top_body.iloc[0] / 1e6:.2f} ล้านคัน**) ตามด้วย {top_body.index[1]}, {top_body.index[2]} และ {top_body.index[3]}"
+        )
+
+    with col_rec.container(border=True, height="stretch"):
+        st.markdown("#### :material/trending_up: ข้อเสนอแนะเชิงกลยุทธ์ (Actionable Recommendations)")
+        st.markdown(
+            "- **ผู้ผลิตรถยนต์**: เร่งลงทุนแพลตฟอร์ม Battery EV ในกลุ่ม **SUV** และ **Sedan** ที่มียอดขายสูง "
+            "พร้อมรักษาจุดเด่นด้านแรงม้าสูงและพัฒนาเทคโนโลยีแบตเตอรี่เพื่อเพิ่มระยะทางวิ่ง\n"
+            "- **ผู้กำหนดนโยบายสิ่งแวดล้อม**: ใช้มาตรการภาษีคาร์บอนและเงินอุดหนุนเพื่อเร่งการเปลี่ยนผ่าน"
+            "จากรถสันดาปยุคเก่า (1990s–2000s) ไปสู่ Hybrid และ BEV ที่ปล่อย CO2 เป็นศูนย์\n"
+            "- **ผู้บริโภค**: เลือก **Battery EV** เพื่อสมรรถนะแรงม้าสูงสุดและค่าการปล่อย CO2 เป็นศูนย์ "
+            "หรือเลือก **Hybrid (HEV)** หากต้องการระยะทางวิ่งต่อถังสูงสุดในพื้นที่ที่สถานีชาร์จยังไม่ครอบคลุม\n"
+            "- **ผู้ประกอบการโครงสร้างพื้นฐาน EV**: ขยายสถานีชาร์จเร็ว (DC Fast Charger) บนเส้นทางระหว่างเมือง"
+            "และเขตเมืองใหญ่เพื่อรองรับความต้องการรถ BEV ที่เติบโตสูงสุดในทศวรรษปัจจุบัน"
+        )
+
+
+def render_ml_evaluation_and_predictor(ml_bundle: dict) -> None:
+    """Render Random Forest classification report, confusion matrix, and interactive predictor."""
+    clf = ml_bundle["model"]
+
+    st.subheader(":material/model_training: แบบจำลองจำแนกขุมพลังรถยนต์และการพยากรณ์ (Classification & Prediction)")
+
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Accuracy", f"{ml_bundle['accuracy']:.2%}", border=True)
+    m2.metric("Macro Precision", f"{ml_bundle['macro_precision']:.2%}", border=True)
+    m3.metric("Macro Recall", f"{ml_bundle['macro_recall']:.2%}", border=True)
+    m4.metric("Macro F1-Score", f"{ml_bundle['macro_f1']:.2%}", border=True)
+
+    col_cm, col_report = st.columns(2)
+    with col_cm.container(border=True, height="stretch"):
+        st.plotly_chart(
+            build_confusion_matrix_chart(ml_bundle["cm_df"]),
+            width="stretch",
+            alt="Confusion matrix heatmap showing exact classification across Gasoline, Diesel, Hybrid (HEV), and Battery EV (BEV)",
+        )
+
+    with col_report.container(border=True, height="stretch"):
+        st.markdown("#### ตารางประสิทธิภาพแบบจำลอง (Classification Report)")
+        st.dataframe(
+            ml_bundle["eval_df"],
+            width="stretch",
+            hide_index=True,
+            column_config={
+                "Class / Summary": st.column_config.TextColumn("Class / Summary"),
+                "Precision": st.column_config.NumberColumn("Precision", format="percent"),
+                "Recall": st.column_config.NumberColumn("Recall", format="percent"),
+                "F1-Score": st.column_config.NumberColumn("F1-Score", format="percent"),
+                "Support": st.column_config.NumberColumn("Support", format="%d"),
+            },
+            alt="Random Forest classification report with precision, recall, F1-score, and support per powertrain class",
+        )
+        st.caption(
+            f"ประเมินจากชุดทดสอบ (Test Set) จำนวน {ml_bundle['test_size']} รุ่น "
+            "(แบ่งแบบ Stratified 80/20 จากข้อมูลทั้งหมด 600 รุ่น)"
+        )
+
+    # Interactive Powertrain Predictor
+    with st.container(border=True):
+        st.markdown("#### :material/psychology: ทดลองทำนายประเภทขุมพลังรถยนต์ (Interactive Powertrain Predictor)")
+        st.caption("ปรับค่าคุณลักษณะของรถยนต์ผ่าน Slider แล้วกดปุ่มทำนายเพื่อดูผลลัพธ์จากแบบจำลอง Random Forest")
+
+        with st.form("prediction_form"):
+            s_col1, s_col2 = st.columns(2)
+            with s_col1:
+                hp_val = st.slider(
+                    "กำลังแรงม้า (horsepower_hp)",
+                    min_value=50.0,
+                    max_value=450.0,
+                    value=210.0,
+                    step=1.0,
+                    key="pred_hp",
+                )
+                range_val = st.slider(
+                    "ระยะทางวิ่งเฉลี่ย (avg_range_km)",
+                    min_value=300.0,
+                    max_value=850.0,
+                    value=560.0,
+                    step=5.0,
+                    key="pred_range",
+                )
+            with s_col2:
+                co2_val = st.slider(
+                    "การปล่อยก๊าซ CO2 (emission_co2_g_km)",
+                    min_value=0.0,
+                    max_value=260.0,
+                    value=105.0,
+                    step=0.5,
+                    key="pred_co2",
+                )
+                sales_val = st.slider(
+                    "ยอดจำหน่ายต่อปี (annual_sales_units)",
+                    min_value=10000,
+                    max_value=110000,
+                    value=55000,
+                    step=500,
+                    key="pred_sales",
+                )
+
+            submitted = st.form_submit_button(
+                "ทำนายประเภทขุมพลังรถยนต์ (Predict Powertrain)",
+                type="primary",
+                icon=":material/bolt:",
+                width="stretch",
+            )
+
+        if submitted or "last_prediction" not in st.session_state:
+            input_df = pd.DataFrame(
+                [
+                    {
+                        "horsepower_hp": hp_val,
+                        "emission_co2_g_km": co2_val,
+                        "avg_range_km": range_val,
+                        "annual_sales_units": sales_val,
+                    }
+                ]
+            )
+            pred_class = str(clf.predict(input_df)[0])
+            probs = clf.predict_proba(input_df)[0]
+            prob_df = pd.DataFrame(
+                {
+                    "Powertrain": clf.classes_,
+                    "Probability (%)": probs * 100.0,
+                }
+            ).sort_values("Probability (%)", ascending=True)
+            st.session_state["last_prediction"] = {
+                "pred_class": pred_class,
+                "confidence": float(probs.max()),
+                "prob_df": prob_df,
+                "inputs": {
+                    "hp": hp_val,
+                    "co2": co2_val,
+                    "range": range_val,
+                    "sales": sales_val,
+                },
+            }
+
+        pred_result = st.session_state["last_prediction"]
+        res_col, prob_col = st.columns([1, 2])
+        with res_col:
+            st.success(
+                f"ประเภทขุมพลังที่ทำนายได้: **{pred_result['pred_class']}**\n\n"
+                f"ความมั่นใจของแบบจำลอง: **{pred_result['confidence']:.1%}**\n\n"
+                f"ค่าที่ป้อน: {pred_result['inputs']['hp']:.0f} HP | "
+                f"CO2 {pred_result['inputs']['co2']:.1f} g/km | "
+                f"ระยะทาง {pred_result['inputs']['range']:.0f} km | "
+                f"ยอดขาย {pred_result['inputs']['sales']:,} คัน",
+                title="ผลการทำนาย (Predicted Powertrain)",
+                icon=":material/check_circle:",
+            )
+        with prob_col:
+            prob_fig = px.bar(
+                pred_result["prob_df"],
+                x="Probability (%)",
+                y="Powertrain",
+                orientation="h",
+                text="Probability (%)",
+                color="Powertrain",
+                color_discrete_map=POWERTRAIN_COLORS,
+                title="ความน่าจะเป็นรายประเภทขุมพลัง (Class Probabilities)",
+            )
+            prob_fig.update_traces(
+                texttemplate="%{x:.1f}%",
+                textposition="outside",
+                hovertemplate="<b>%{y}</b><br>Probability: %{x:.1f}%<extra></extra>",
+            )
+            prob_fig.update_layout(
+                showlegend=False,
+                xaxis=dict(range=[0, 118]),
+                xaxis_title="Probability (%)",
+                yaxis_title="",
+                height=250,
+                margin=dict(t=45, b=20, l=10, r=40),
+            )
+            st.plotly_chart(
+                prob_fig,
+                width="stretch",
+                alt="Horizontal bar chart showing predicted probability percentages across all four powertrain classes",
+            )
+
+
 def main() -> None:
     df = load_data(DATA_PATH)
-    rf_accuracy, importance_df = train_powertrain_classifier(df)
+    ml_bundle = train_powertrain_model(df)
+    rf_accuracy = ml_bundle["accuracy"]
+    importance_df = ml_bundle["importance_df"]
 
     # Header
     st.title("Car Evolution Dashboard: From ICE to Electric Vehicles")
     st.caption(
         "Mini Project 2 : Data Visualization and Analytics | จัดทำโดย นายปรัชญา วงษ์ภา (056860405042-3)"
     )
+
+    # Project Overview (Objectives, Target Users, Dataset)
+    render_project_overview(df)
+    st.divider()
 
     # Sidebar Filters
     st.sidebar.header("ตัวกรองข้อมูล (Filters)")
@@ -387,6 +720,18 @@ def main() -> None:
                 f"แบบจำลอง RandomForestClassifier จำแนกประเภทขุมพลัง (powertrain) "
                 f"ได้ความแม่นยำ **{rf_accuracy:.2%}** บนชุดทดสอบ (120 รุ่น)"
             )
+
+    st.divider()
+
+    # Data Storytelling & Recommendations
+    render_storytelling_section(df)
+
+    st.divider()
+
+    # ML Evaluation Metrics, Confusion Matrix, and Interactive Predictor
+    render_ml_evaluation_and_predictor(ml_bundle)
+
+    st.divider()
 
     # Dataset Explorer
     explorer = st.expander(
